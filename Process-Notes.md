@@ -3,7 +3,8 @@
 * For each year since 1994 (when the first statement was released), visit the FOMC Transcripts page for that year, i.e. [1994](https://www.federalreserve.gov/monetarypolicy/fomchistorical1994.htm)
   * For each meeting with a statement, i.e. [Feb 4, 1994](https://www.federalreserve.gov/fomc/19940204default.htm)
     * Create a file in `statements/` for that release with the naming convention `YYYYMMDD.txt`
-    * Overwrite `statement.txt` with the contents of that release and commit with a standard commit message
+    * Paste body of statement copied from FOMC website in plain text and break lines at 80 chars
+    * Overwrite `statement.txt` with the contents of that release and commit with a commit message containing the date and link to the FOMC webpage
 
 # FOMC Statement List
 
