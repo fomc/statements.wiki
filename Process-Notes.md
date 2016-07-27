@@ -5,3 +5,4 @@
     * Create a file in `statements/` for that release with the naming convention `YYYYMMDD.txt`
     * Paste body of statement copied from FOMC website in plain text and break lines at 80 chars
     * Overwrite `statement.txt` with the contents of that release and commit with a commit message containing the date and link to the FOMC webpage
+  * Follow the same process for Implementation Notes, but update `implementation_notes.txt`
