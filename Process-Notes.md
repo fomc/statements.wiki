@@ -1,33 +1,7 @@
 # Processing of the statements off of the FOMC website and pulling into the repo
 
-* For each year since 1994 (when the first statement was released), visit the FOMC Transcripts page for that year, i.e. [1994](https://www.federalreserve.gov/monetarypolicy/fomchistorical1994.htm)
-  * For each meeting with a statement, i.e. [Feb 4, 1994](https://www.federalreserve.gov/fomc/19940204default.htm)
+* For each year since 1994 (when the first statement was released), visit the FOMC Transcripts page for that year, i.e. [1994](https://www.federalreserve.gov/monetarypolicy/fomchistorical1994.htm) [Full List](https://github.com/fomc/statements/wiki/FOMC-By-Year)
+  * For each meeting with a statement, i.e. [Feb 4, 1994](https://www.federalreserve.gov/fomc/19940204default.htm) [Full List](https://github.com/fomc/statements/wiki/FOMC-Statement-List)
     * Create a file in `statements/` for that release with the naming convention `YYYYMMDD.txt`
     * Paste body of statement copied from FOMC website in plain text and break lines at 80 chars
     * Overwrite `statement.txt` with the contents of that release and commit with a commit message containing the date and link to the FOMC webpage
-
-# FOMC: Transcripts and Other Historical Materials
-
-* [1994](https://www.federalreserve.gov/monetarypolicy/fomchistorical1994.htm) (the first year that the FOMC released statements)
-* [1995](https://www.federalreserve.gov/monetarypolicy/fomchistorical1995.htm)
-* [1996](https://www.federalreserve.gov/monetarypolicy/fomchistorical1996.htm)
-* [1997](https://www.federalreserve.gov/monetarypolicy/fomchistorical1997.htm)
-* [1998](https://www.federalreserve.gov/monetarypolicy/fomchistorical1998.htm)
-* [1999](https://www.federalreserve.gov/monetarypolicy/fomchistorical1999.htm)
-* [2000](https://www.federalreserve.gov/monetarypolicy/fomchistorical2000.htm)
-* [2001](https://www.federalreserve.gov/monetarypolicy/fomchistorical2001.htm)
-* [2002](https://www.federalreserve.gov/monetarypolicy/fomchistorical2002.htm)
-* [2003](https://www.federalreserve.gov/monetarypolicy/fomchistorical2003.htm)
-* [2004](https://www.federalreserve.gov/monetarypolicy/fomchistorical2004.htm)
-* [2005](https://www.federalreserve.gov/monetarypolicy/fomchistorical2005.htm)
-* [2006](https://www.federalreserve.gov/monetarypolicy/fomchistorical2006.htm)
-* [2007](https://www.federalreserve.gov/monetarypolicy/fomchistorical2007.htm)
-* [2008](https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm)
-* [2009](https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm)
-* [2010](https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm)
-* [2011](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#9662)
-* [2012](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#11655)
-* [2013](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#18545)
-* [2014](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#20363)
-* [2015](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#22808)
-* [2016](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#24561)
