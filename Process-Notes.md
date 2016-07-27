@@ -6,11 +6,6 @@
     * Paste body of statement copied from FOMC website in plain text and break lines at 80 chars
     * Overwrite `statement.txt` with the contents of that release and commit with a commit message containing the date and link to the FOMC webpage
 
-# FOMC Statement List
-
-* [February 4, 1994](https://www.federalreserve.gov/fomc/19940204default.htm)
-* [March 22, 1994](https://www.federalreserve.gov/fomc/19940322default.htm)
-
 # FOMC: Transcripts and Other Historical Materials
 
 * [1994](https://www.federalreserve.gov/monetarypolicy/fomchistorical1994.htm) (the first year that the FOMC released statements)
@@ -30,9 +25,9 @@
 * [2008](https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm)
 * [2009](https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm)
 * [2010](https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm)
-* [2011](https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm)
-* [2012](https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm)
-* [2013](https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm)
-* [2014](https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm)
-* [2015](https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm)
-* [2016](https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm)
+* [2011](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#9662)
+* [2012](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#11655)
+* [2013](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#18545)
+* [2014](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#20363)
+* [2015](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#22808)
+* [2016](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm#24561)
